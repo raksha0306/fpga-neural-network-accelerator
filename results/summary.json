@@ -1,0 +1,22 @@
+{
+  "train_correct": 78,
+  "train_size": 80,
+  "test_size": 20,
+  "float_correct": 19,
+  "integer_correct": 19,
+  "rtl_correct": 19,
+  "changed_predictions": 0,
+  "errors": [
+    70
+  ],
+  "passed": {
+    "mac": 9,
+    "relu": 8,
+    "neuron": 3,
+    "dense_layer": 24,
+    "neural_network": 24
+  },
+  "failed": 0,
+  "mismatches": 0,
+  "cycles": 35
+}

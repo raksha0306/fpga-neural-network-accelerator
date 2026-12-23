@@ -1,0 +1,10 @@
+.venv/
+.tools/
+build/
+__pycache__/
+*.vcd
+*.vvp
+*.log
+*.pyc
+
+/personal_learning/

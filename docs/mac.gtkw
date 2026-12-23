@@ -1,0 +1,13 @@
+[size] 1320 430
+[sst_width] 170
+[sst_expanded] 0
+*-14.35 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+@28
+mac_tb.dut.clk
+mac_tb.dut.reset
+mac_tb.dut.enable
+@420
+mac_tb.dut.a[7:0]
+mac_tb.dut.b[7:0]
+mac_tb.dut.product[15:0]
+mac_tb.dut.acc[31:0]
